@@ -40,4 +40,4 @@ claude plugin validate .claude-plugin/marketplace.json --strict
 
 本项目从 [Claude Code 的 Stop 接口](https://code.claude.com/docs/en/hooks#stop) 出发独立实现，并可通过插件市场安装。
 
-[MIT 许可证](LICENSE)
+[MITNC-1.0 许可证](https://github.com/the-shop/mitnc/blob/main/LICENSE)
